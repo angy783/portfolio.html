@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rwego Angy Klein | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+}
+
+nav{
+    background:#0d6efd;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#0d6efd,#00c6ff);
+    color:white;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:24px;
+}
+
+.btn{
+    margin-top:25px;
+    padding:15px 35px;
+    background:white;
+    color:#0d6efd;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+    color:#0d6efd;
+}
+
+.about{
+    background:white;
+    border-radius:15px;
+    padding:40px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#0d6efd;
+    margin-bottom:10px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    font-size:20px;
+    margin:10px 0;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Rwego Angy Klein</div>
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+    <h1>Rwego Angy Klein</h1>
+    <p>Student • Future Developer • Football Lover</p>
+    <a href="#about" class="btn">Learn More</a>
+</div>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+        <p>
+            Hello! My name is <strong>Rwego Angy Klein</strong>.
+            I am passionate about technology and software development.
+            I enjoy learning new programming skills, building projects,
+            and exploring how technology can solve real-world problems.
+            My goal is to grow as a developer and create useful digital solutions.
+        </p>
+    </div>
+</section>
+
+<section id="hobbies">
+    <h2 class="section-title">My Hobbies</h2>
+
+    <div class="skills">
+
+        <div class="card">
+            <h3>⚽ Football</h3>
+            <p>
+                I enjoy playing football, staying active,
+                and working together as part of a team.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Coding</h3>
+            <p>
+                I love coding and creating websites,
+                applications, and technology projects.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>👨‍👩‍👧‍👦 Family Time</h3>
+            <p>
+                Spending quality time with my family is one
+                of the things I value most.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills">
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Building structured and responsive web pages.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Designing beautiful and user-friendly interfaces.</p>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Creating interactive and dynamic web experiences.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact">
+        <p>📧 your-email@example.com</p>
+        <p>📱 +250 XXX XXX XXX</p>
+        <p>📍 Kigali, Rwanda</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Rwego Angy Klein | Personal Portfolio
+</footer>
+
+</body>
+</html>
